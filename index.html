@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wisnu Kertopati | Web &amp; Mobile Developer</title>
+<meta name="description" content="Portfolio of Wisnu Kertopati, an Informatics student building web and mobile apps with Laravel and Flutter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" aria-label="Main">
+  <a href="#top" class="logo"><i></i>wisnu.dev</a>
+  <a class="l" href="#about">About</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#process">Process</a>
+  <a class="l" href="#contact">Contact</a>
+  <button class="kbd" id="palBtn" aria-label="Open command menu"><span class="t">Search</span><span>⌘K</span></button>
+  <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-bg"><div class="orb"></div><div class="orb b"></div><div class="dots"></div><div class="spot" id="spot"></div></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="chip"><b></b>Open to internship <span class="sep">/</span> <span id="heroClock">Surakarta</span></div>
+      <h1><span class="line"><span>Wisnu</span></span><span class="line"><span class="grad">Kertopati.</span></span></h1>
+      <div class="rotator">I build
+        <span class="rot" id="rot"><span class="on">web applications</span><span>mobile apps</span><span>admin dashboards</span><span>REST APIs</span></span>
+      </div>
+      <p class="lead">Informatics student at Universitas Pignatelli Triputra. I work with Laravel and Flutter, and I like taking a system from analysis (requirements, ERD, DFD) all the way to a product people actually use.</p>
+      <div class="cta">
+        <a href="#work" class="btn btn-p">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#contact" class="btn btn-g">Get in touch</a>
+      </div>
+    </div>
+    <div class="term" aria-label="Terminal introduction">
+      <div class="term-bar"><i></i><i></i><i></i><em>wisnu@portfolio: ~</em></div>
+      <pre id="term" aria-live="polite"></pre>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll<span></span></div>
+</header>
+
+<!-- ABOUT / BENTO -->
+<section class="s" id="about">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="eyebrow">01 / about</div><h2>Developer with an<br>analyst's habit.</h2></div>
+      <p>I start every project by understanding the process, then model it, build it, and document it.</p>
+    </div>
+    <div class="bento">
+      <div class="sp b b-bio rv">
+        <div>
+          <span class="lbl">profile</span>
+          <p class="big">I believe good technology should not only work, it should feel clear to the people using it.</p>
+          <p>Fifth-semester Informatics student with interests in web development, AI engineering, and data analysis. Most of my work starts with talking to the user and mapping the flow before writing a line of code.</p>
+        </div>
+        <div class="sig">
+          <div><strong>4+</strong>shipped projects</div>
+          <div><strong>3</strong>platforms in one system</div>
+          <div><strong>17</strong>tables in the Cofflow ERD</div>
+        </div>
+      </div>
+      <div class="sp b b-loc rv d1">
+        <span class="lbl">local time</span>
+        <div><div class="clock" id="clock">--:--<small>WIB</small></div><div class="place">Surakarta, Central Java · UTC+7</div></div>
+      </div>
+      <div class="sp b b-edu rv d2">
+        <span class="lbl">education</span>
+        <h3>S1 Informatika</h3>
+        <p>Universitas Pignatelli Triputra</p>
+        <div class="prog"><i></i></div>
+        <div class="prog-l"><span>semester 5 / 8</span><span>2024 →</span></div>
+      </div>
+      <div class="sp b-stack rv">
+        <span class="lbl">stack</span>
+        <div class="marquee"><div class="track" id="mq1"></div><div class="track" aria-hidden="true" id="mq1b"></div></div>
+        <div class="marquee r"><div class="track" id="mq2"></div><div class="track" aria-hidden="true" id="mq2b"></div></div>
+      </div>
+      <div class="sp b b-learn rv">
+        <span class="lbl">currently learning</span>
+        <div class="row"><span class="pill">React</span><span class="pill">TensorFlow</span></div>
+      </div>
+      <div class="sp b b-org rv d1">
+        <span class="lbl">organization</span>
+        <h3>Upitra Tech Club</h3>
+        <p>Equipment &amp; supplies division, handling technical setup for campus tech seminars.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="s" id="work">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="eyebrow">02 / selected work</div><h2>Things I've built.</h2></div>
+      <p>Real systems, real screens. Click the tabs to look around.</p>
+    </div>
+
+    <!-- COFFLOW -->
+    <article class="proj">
+      <div class="media rv">
+        <div class="browser">
+          <div class="bbar"><div class="dots3"><i></i><i></i><i></i></div><div class="url" data-url>admin.cofflow.app/dashboard</div></div>
+          <div class="screen" data-screen>
+            <img class="on" src="img/cofflow-admin-dashboard.webp" loading="lazy" alt="Cofflow admin dashboard" data-path="dashboard">
+            <img src="img/cofflow-order-monitor.webp" loading="lazy" alt="Cofflow order monitor" data-path="orders">
+            <img src="img/cofflow-menu-management-with-bom.webp" loading="lazy" alt="Cofflow menu management with BOM" data-path="menu">
+            <img src="img/cofflow-stock-opname-approval.webp" loading="lazy" alt="Cofflow stock opname approval" data-path="stock-opname">
+            <img src="img/cofflow-sales-report.webp" loading="lazy" alt="Cofflow sales report" data-path="reports">
+          </div>
+        </div>
+        <div class="tabs" data-tabs>
+          <button class="tab on">Dashboard<i class="bar"></i></button><button class="tab">Orders<i class="bar"></i></button><button class="tab">Menu &amp; BOM<i class="bar"></i></button><button class="tab">Opname<i class="bar"></i></button><button class="tab">Reports<i class="bar"></i></button>
+        </div>
+      </div>
+      <div class="info rv d1">
+        <div class="num">001 · capstone · 2026</div>
+        <h3>Cofflow</h3>
+        <div class="sub">Coffee-shop operations, end to end</div>
+        <p>Konco Space's queue piled up at peak hours, stock wasn't deducted when drinks sold, and shift stock counts lived on paper. Cofflow connects three apps to one Laravel backend to fix that.</p>
+        <ul class="feat">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Customer app:</b> pre-order, QRIS / VA payment via Midtrans, live queue number.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Employee POS:</b> walk-in orders and a queue monitor refreshed every 10 s.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Web admin:</b> BOM recipes deduct stock per gram/ml; shift opname needs owner approval.</span></li>
+        </ul>
+        <dl class="kv">
+          <div><dt>role</dt><dd>Full-stack, working on the customer &amp; employee apps, frontend and backend</dd></div>
+          <div><dt>team</dt><dd>4 people · Kanban</dd></div>
+          <div><dt>client</dt><dd>Konco Space (pilot partner)</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Laravel 13</span><span class="tag">Flutter</span><span class="tag">Tailwind v4</span><span class="tag">Sanctum</span><span class="tag">Midtrans</span><span class="tag">FCM</span></div>
+      </div>
+    </article>
+
+    <!-- TOMAS -->
+    <article class="proj rev">
+      <div class="media rv">
+        <div class="browser">
+          <div class="bbar"><div class="dots3"><i></i><i></i><i></i></div><div class="url" data-url>tomas-admin/dashboard</div></div>
+          <div class="screen" data-screen>
+            <img class="on" src="img/tomas-admin-dashboard.webp" loading="lazy" alt="TOMAS admin dashboard" data-path="dashboard">
+            <img src="img/tomas-worker-data.webp" loading="lazy" alt="TOMAS worker data" data-path="workers">
+            <img src="img/tomas-orders.webp" loading="lazy" alt="TOMAS orders" data-path="orders">
+            <img src="img/tomas-reviews.webp" loading="lazy" alt="TOMAS reviews" data-path="reviews">
+          </div>
+        </div>
+        <div class="tabs" data-tabs>
+          <button class="tab on">Dashboard<i class="bar"></i></button><button class="tab">Workers<i class="bar"></i></button><button class="tab">Orders<i class="bar"></i></button><button class="tab">Reviews<i class="bar"></i></button>
+        </div>
+        <p class="note">// captured from the admin source with sample data</p>
+      </div>
+      <div class="info rv d1">
+        <div class="num">002 · mobile &amp; web</div>
+        <h3>TOMAS</h3>
+        <div class="sub">A marketplace for home services</div>
+        <p>TOMAS connects households with workers for electrical, plumbing, and painting jobs. Users find a worker, order, chat, and leave a review; location runs on OpenStreetMap.</p>
+        <ul class="feat">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Admin panel:</b> users, workers, services, orders, reviews, and chat logs in one place.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Worker profiles:</b> category, location, work photos, and active status.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Realtime data:</b> Firestore as the shared store for app and admin.</span></li>
+        </ul>
+        <div class="tags"><span class="tag">Flutter</span><span class="tag">Laravel</span><span class="tag">Firebase</span><span class="tag">OpenStreetMap</span><span class="tag">JavaScript</span></div>
+        <a class="ext" href="https://github.com/kibideci/tomas_admin" target="_blank" rel="noopener">View source on GitHub ↗</a>
+      </div>
+    </article>
+
+    <!-- MINIS -->
+    <div class="minis">
+      <a class="sp mini rv" href="https://kibify.netlify.app" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/kibify-link-page.webp" loading="lazy" alt="Kibify link page"></div>
+        <div class="body"><div><span class="lbl">003 · html / css</span><h4>Kibify</h4><p>Tech brand for software products and digital assets.</p></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <a class="sp mini rv d1" href="https://kibideci.github.io/KibiNime/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/kibinime-landing-page.webp" loading="lazy" alt="KibiNime landing page"></div>
+        <div class="body"><div><span class="lbl">004 · html / css</span><h4>KibiNime</h4><p>A small anime hub about One Piece.</p></div><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="s" id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="eyebrow">03 / process</div><h2>How I work.</h2></div>
+      <p>The same four steps on every project, from a class assignment to a capstone.</p>
+    </div>
+    <div class="steps">
+      <div class="sp step rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><div class="n">01</div><h4>Analyze</h4><p>Talk to the user, observe the process, write down what actually hurts.</p></div>
+      <div class="sp step rv d1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4a2 2 0 0 1 2 2V14"/></svg></div><div class="n">02</div><h4>Model</h4><p>Agree on the system with DFD, ERD, and sequence diagrams before building it.</p></div>
+      <div class="sp step rv d2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 18-6-6 6-6M16 6l6 6-6 6"/></svg></div><div class="n">03</div><h4>Build</h4><p>Laravel APIs and admin, Flutter clients, tested against real scenarios.</p></div>
+      <div class="sp step rv d3"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><div class="n">04</div><h4>Document</h4><p>Reports and diagrams so the next person can pick it up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="ring"></div>
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center">04 / contact</div>
+    <h2 class="rv">Let's build<br><span class="grad">something.</span></h2>
+    <p class="rv">Open to internships, collaborations, and freelance web work. The fastest way to reach me is email.</p>
+    <div class="mailbox rv"><span>wisnukertopati37@gmail.com</span><button id="copyBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Copy</button></div>
+    <div class="links rv">
+      <a href="mailto:wisnukertopati37@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email</a>
+      <a href="https://github.com/kibideci" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.5V22"/></svg>GitHub</a>
+      <a href="https://wa.me/6285608669322" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+62 856-0866-9322</a>
+      <a href="https://instagram.com/wisnukertopati" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Wisnu Kertopati</span><span class="mono">press ⌘K / Ctrl+K</span></div></footer>
+
+<!-- COMMAND PALETTE -->
+<div class="pal-back" id="pal" role="dialog" aria-modal="true" aria-label="Command menu">
+  <div class="pal">
+    <input id="palIn" placeholder="Type a command or search…" autocomplete="off">
+    <ul id="palList"></ul>
+    <div class="ft"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
